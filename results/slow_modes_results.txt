@@ -1,0 +1,36 @@
+# Colab shared CPU, n=1500, seeds 100-102. Timings not used.
+# Table A: IR plain (no shift) vs GMRES-IR (progressive shift)
+  k   kappa seed | IR simple        | GMRES-IR                    sigma
+  5   1e+08    0 | IR6              | OK(out=2,in=7)              0e+00
+  5   1e+08    1 | IR14             | OK(out=2,in=9)              0e+00
+  5   1e+08    2 | IR6              | OK(out=2,in=10)             0e+00
+  5   1e+10    0 | fb_info          | OK(out=3,in=37)             1e-07
+  5   1e+10    1 | STAG(k=4)        | OK(out=2,in=14)             0e+00
+  5   1e+10    2 | fb_info          | OK(out=3,in=60)             1e-07
+  5   1e+12    0 | fb_info          | NO_CONV(in=376)             1e-07
+  5   1e+12    1 | STAG(k=4)        | OK(out=7,in=158)            0e+00
+  5   1e+12    2 | fb_info          | NO_CONV(in=380)             1e-07
+ 50   1e+08    0 | STAG(k=4)        | OK(out=2,in=21)             0e+00
+ 50   1e+08    1 | IR19             | OK(out=2,in=18)             0e+00
+ 50   1e+08    2 | IR18             | OK(out=2,in=20)             0e+00
+ 50   1e+10    0 | fb_info          | OK(out=5,in=450)            1e-07
+ 50   1e+10    1 | fb_info          | OK(out=4,in=360)            1e-07
+ 50   1e+10    2 | fb_info          | OK(out=6,in=540)            1e-07
+ 50   1e+12    0 | fb_info          | NO_CONV(in=900)             1e-07
+ 50   1e+12    1 | fb_info          | NO_CONV(in=900)             1e-07
+ 50   1e+12    2 | fb_info          | NO_CONV(in=900)             1e-07
+
+# Table B: control, same shift sigma=1e-7 for both
+  k   kappa seed | IR sigma=1e-7  | GMRES sigma=1e-7
+  5   1e+10    0 | STAG(k=6)      | OK(out=3,in=37)
+  5   1e+10    1 | STAG(k=5)      | OK(out=3,in=38)
+  5   1e+10    2 | STAG(k=3)      | OK(out=3,in=60)
+  5   1e+12    0 | STAG(k=10)     | NO_CONV(in=376)
+  5   1e+12    1 | STAG(k=12)     | NO_CONV(in=352)
+  5   1e+12    2 | STAG(k=6)      | NO_CONV(in=380)
+ 50   1e+10    0 | STAG(k=7)      | OK(out=5,in=450)
+ 50   1e+10    1 | STAG(k=4)      | OK(out=4,in=360)
+ 50   1e+10    2 | STAG(k=8)      | OK(out=6,in=540)
+ 50   1e+12    0 | STAG(k=8)      | NO_CONV(in=900)
+ 50   1e+12    1 | STAG(k=3)      | NO_CONV(in=900)
+ 50   1e+12    2 | STAG(k=7)      | NO_CONV(in=900)
