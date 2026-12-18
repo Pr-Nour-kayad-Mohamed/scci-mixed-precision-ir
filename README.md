@@ -14,3 +14,10 @@ Findings (this family only)
 - At kappa 1e10 with shift, GMRES-IR needed about 7-12 inner iterations per slow mode (5 cases); this is an observation, not a law.
 
 Not established: real operators, dependence on n and seeds, cause of the kappa 1e12 failures for k=5, GPU or lower-precision behaviour.
+
+## Archive
+
+Version archivée : https://doi.org/10.5281/zenodo.25373436 (v0.1.0, tag mpir-v0.1.0).
+Toutes versions : https://doi.org/10.5281/zenodo.25373435
+SHA-256 de l'archive zip : f3a59582a08a329e8900ada523eb427b73abd9f9fd51164acb5e978c60e159c8
+(Les empreintes de SHA256SUMS concernent les fichiers de la v0.1.0.)
